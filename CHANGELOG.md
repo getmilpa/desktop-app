@@ -3,6 +3,13 @@
 All notable changes to milpa/desktop-app are documented here. This project adheres to
 [Semantic Versioning](https://semver.org/) and [Keep a Changelog](https://keepachangelog.com/).
 
+## [0.55.1](https://github.com/getmilpa/desktop-app/compare/v0.55.0...v0.55.1) (2026-12-16)
+
+
+### Bug Fixes
+
+* the default endpoint is a placeholder, not a lab machine's name (greenhouse evidence/1144) ([#111](https://github.com/getmilpa/desktop-app/issues/111)) ([ebb4747](https://github.com/getmilpa/desktop-app/commit/ebb4747276b644d3b71424d1f3370e1ff47b89f5))
+
 ## [0.55.0](https://github.com/getmilpa/desktop-app/compare/v0.54.0...v0.55.0) (2026-09-07)
 
 
